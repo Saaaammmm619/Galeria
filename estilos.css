@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+}
+body{
+  font-family: "Montserrat", sans-serif;
+}
+.contenedor{
+  max-width: 1200px;
+  margin: 0 auto;
+  margin-top: 40px;
+}
+.card{
+  width: 320px;
+  background-color: #f2f2f2;
+  padding: 10px;
+  margin: 10px;
+  border-radius: 8px;
+  border: solid 0.5px #cbc3c3;
+  display: inline-block;
+}
+.card img{
+  display: block;
+  max-height: 280px;
+  margin: 16px auto;
+  filter: drop-shadow(2px 0px 8px #515151);
+}
+.card h2{
+  margin-top: 2px;
+  margin-bottom: 8px;
+  color: #373737;
+  text-align: center;
+}
+.card p{
+  font-size: 16px;
+  color: #515151;
+  text-align: center;
+}
+
+.tarjeta1{
+  background-color: #fe0000;
+}
+
+.tarjeta2 {
+  background-color: blue;
+}
+
+.tarjeta3 {
+  background-color: aqua;
+}
+
+.tarjeta4 {
+  background-color: coral;
+}
+
+.tarjeta5 {
+  background-color: hotpink;
+  background-position: center;
+}
+
+.tarjeta6 {
+  background-color: midnightblue;
+}
+
+.tarjetaRGBA {
+  background-color: rgba(150, 170, 251, 100);
+}
+
+.cardbody8 {
+  background:url(CaseKame.jpg);
+  background-size: cover;
+}
+
+.tarjeta9{
+  background-attachment:fixed;
+  background:url(CaseKame.jpg);
+}
+
+.tarjeta10{
+  background: linear-gradient(red, pink);
+}
+
+.tarjeta11{
+  background: radial-gradient(rgb(0,240,254),rgb(14,30,88 ));
+  font-size: 1.5rem;
+
+}
+
+.tarjeta12{
+  text-transform: lowercase;
+  letter-spacing: 10px;
+  text-shadow: 2px 2px  #f30b0b;
+  font-family: "Bitcount Single Ink";
+  font-size: 70%;
+  font-style: italic;
+  font-weight: 100%
+}
+
+.tarjeta13{
+  padding: 5rem;
+  margin: 35px;
+  height: 10em;
+}
+
+.tarjeta14{
+  top: 10vw;
+  height: 10vh;
+  object-fit: fill;
+  
+}
+
+.imagen1{
+  max-width: 100%;
+  height: auto;
+}
+
+ 
+
